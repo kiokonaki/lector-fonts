@@ -1,6 +1,6 @@
 # lector-fonts
 
-Pre-built `.cpfont` SD card fonts for [lector](https://github.com/diogo7dias/lector) readers.
+Pre-built `.cpfont` SD card fonts for [lector](https://github.com/kiokonaki/lector) readers.
 
 26 families, point sizes 10 to 18 (OpenDyslexic 8 to 16).
 
@@ -18,7 +18,7 @@ pointer to the current build; `-r<n>` suffixed tags are the immutable revisions 
 
 ## Building
 
-The fonts are generated from [`lib/EpdFont/scripts/sd-fonts.yaml`](https://github.com/diogo7dias/lector/blob/main/lib/EpdFont/scripts/sd-fonts.yaml)
+The fonts are generated from [`lib/EpdFont/scripts/sd-fonts.yaml`](https://github.com/kiokonaki/lector/blob/main/lib/EpdFont/scripts/sd-fonts.yaml)
 in the firmware repository. This repository only carries the built artifacts.
 
 ## Licences
